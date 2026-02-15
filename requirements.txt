@@ -1,0 +1,12 @@
+gemini_webapi>=1.19.0
+browser-cookie3>=0.19.1
+
+# Core dependencies (also pulled in by gemini_webapi)
+httpx[http2]~=0.28.1
+loguru~=0.7.3
+orjson~=3.11.7
+pydantic~=2.12.5
+
+# API server
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
